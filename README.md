@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Adithya
 
-<!--
-**adhi-121/adhi-121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student exploring simulations, quantitative finance, graphics programming, and mathematically driven software.
 
-Here are some ideas to get you started:
+## Interests
+- Quantitative Finance
+- Stochastic Processes
+- Graphics Programming
+- OpenGL
+- Mathematical Computing
+- Simulation Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Monte Carlo Option Pricing
+- OpenGL Physics Simulations
+- Procedural Systems
+
+## Tech
+C • C++ • Python • OpenGL • Git
