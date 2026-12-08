@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250">
+<rect x=".5" y=".5" width="479" height="249" rx="12" fill="#10161e" stroke="#30404d"/>
+<path d="M0 42 H480" stroke="#2a3845"/>
+<g font-family="monospace" font-size="12" fill="#92a8b9"><text x="22" y="26">01 / SYSTEMS</text><text x="457" y="26" text-anchor="end" fill="#6ce6c6">↗</text></g>
+<text x="22" y="92" font-family="sans-serif" font-size="30" font-weight="700" fill="#eaf1f8">VM16</text>
+<g font-family="sans-serif" font-size="17" fill="#aebdca"><text x="23" y="127">A 16-bit virtual machine</text><text x="23" y="151">and its own assembler.</text></g>
+<g transform="translate(309 57)" stroke="#6ce6c6" stroke-width="1.5" fill="none"><rect x="28" y="16" width="92" height="91" rx="5" fill="#15252d"/><rect x="43" y="31" width="62" height="61" rx="3" stroke="#375b60"/><path d="M40 16 V5 M57 16 V5 M74 16 V5 M91 16 V5 M108 16 V5 M40 107 V118 M57 107 V118 M74 107 V118 M91 107 V118 M108 107 V118 M28 30 H16 M28 46 H16 M28 62 H16 M28 78 H16 M28 94 H16 M120 30 H132 M120 46 H132 M120 62 H132 M120 78 H132 M120 94 H132"/><text x="74" y="67" text-anchor="middle" font-family="monospace" font-size="22" fill="#6ce6c6" stroke="none">16</text></g>
+<path d="M22 192 H458" stroke="#2a3845"/>
+<circle cx="27" cy="220" r="4" fill="#6ce6c6"/>
+<text x="40" y="224" font-family="monospace" font-size="12" fill="#92a8b9">C++  /  ISA DESIGN</text>
+</svg>

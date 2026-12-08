@@ -1,45 +1,29 @@
-<div align="center">
-  <img src="assets/header.gif" alt="Adithya — Computer science undergraduate. Systems, graphics and simulation. Animated parametric curve." width="100%" />
-</div>
+<p align="center">
+  <img src="assets/header.gif" alt="Adithya | Computer science undergraduate | Systems, graphics and simulation" width="100%" />
+</p>
 
-<br />
+<p align="center">
+  I like building software where the interesting part is figuring out how it works.<br />
+  Currently exploring low-level systems, computational mathematics and computer graphics.
+</p>
 
-### `01` — A little about me
+## Projects
 
-I'm a computer science student who likes taking things apart to understand how they work, then trying to build them back from scratch.
+<a href="https://github.com/adhi-121/VM16"><img src="assets/vm16.svg" width="49%" alt="VM16 — Custom 16-bit virtual machine and assembler" /></a>
+<a href="https://github.com/adhi-121?tab=repositories"><img src="assets/pendulum.svg" width="49%" alt="Double Pendulum — Numerical simulation of chaotic motion" /></a>
 
-I'm particularly drawn to problems where **code meets mathematics**, whether that's a virtual processor, a physics simulation, or a graphics engine. I like experimenting with ideas beyond the usual application-development stack.
+<p align="right"><a href="https://github.com/adhi-121?tab=repositories">All repositories ↗</a></p>
 
-### `02` — Selected work
+## Toolbox
 
-| Project | What it does | Domain |
-| :--- | :--- | :--- |
-| [**VM16**](https://github.com/adhi-121/VM16) | A 16-bit virtual machine with a custom instruction set, registers, memory, and an assembler. | `Systems` |
-| **Double Pendulum** | A computational experiment in nonlinear dynamics and chaotic motion. | `Simulation` |
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,git,github,vscode&theme=dark" alt="C, C++, Python, Java, Git, GitHub, VS Code" />
+</p>
 
-[Explore my repositories →](https://github.com/adhi-121?tab=repositories)
+<img src="https://img.shields.io/badge/OpenGL-10161E?style=flat-square&logo=opengl&logoColor=6CE6C6" alt="OpenGL" /> <img src="https://img.shields.io/badge/NumPy-10161E?style=flat-square&logo=numpy&logoColor=6CE6C6" alt="NumPy" /> <img src="https://img.shields.io/badge/SQL-10161E?style=flat-square&logo=postgresql&logoColor=6CE6C6" alt="SQL" />
 
-### `03` — Tools of the trade
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,java,git,github,vscode&amp;theme=dark" alt="C, C++, Python, Java, Git, GitHub, VS Code" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/OpenGL-0D131C?style=for-the-badge&amp;logo=opengl&amp;logoColor=6CE6C6" alt="OpenGL" />
-  <img src="https://img.shields.io/badge/NumPy-0D131C?style=for-the-badge&amp;logo=numpy&amp;logoColor=6CE6C6" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SQL-0D131C?style=for-the-badge&amp;logoColor=6CE6C6" alt="SQL" />
-</div>
-
-### `04` — Things I want to understand better
-
-```text
-  Computer architecture       How machines execute instructions
-  Graphics programming        How mathematics becomes a world
-  Simulation systems          How simple rules produce complex behaviour
-  Quantitative finance        How uncertainty can be modelled
-```
-
----
-
-<div align="center">
-  <sub>Always a work in progress — both the code and the programmer.</sub>
-</div>
+<details>
+  <summary>Beyond the repositories</summary>
+  <br />
+  I'm a CS undergraduate interested in computer architecture, simulation, game development, algorithms and quantitative finance. Most of my projects start with a question about how something works.
+</details>
